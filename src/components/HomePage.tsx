@@ -32,19 +32,32 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
           {/* Left Narrative Column */}
           <div className="lg:col-span-7 flex flex-col justify-between py-2">
             <div>
-              <p className="text-sm font-medium text-[#A89EC2] tracking-[0.01em]">
-                Kids Match-3 Adventure · Ages 4–10 · 100% Ad-Free · COPPA Compliant
-              </p>
+              <div className="flex items-center gap-3.5">
+                <img
+                  src="./assets/aistudio/IMG_5302_859f20c1.jpeg"
+                  alt="Royal Crush app icon"
+                  referrerPolicy="no-referrer"
+                  className="w-12 h-12 rounded-2xl object-cover border border-[#3B3257] shrink-0"
+                />
+                <div>
+                  <p className="font-display text-sm font-bold text-[#F5F3FA]">
+                    Royal Crush
+                  </p>
+                  <p className="text-xs sm:text-sm font-medium text-[#A89EC2] tracking-[0.01em]">
+                    Kids Match-3 Adventure · Ages 4–10 · 100% Ad-Free · COPPA Compliant
+                  </p>
+                </div>
+              </div>
 
               <h1
-                className="mt-4 font-display font-extrabold text-[#F5F3FA] tracking-tight leading-[1.08] [text-wrap:balance]"
+                className="mt-5 font-display font-extrabold text-[#F5F3FA] tracking-tight leading-[1.08] [text-wrap:balance]"
                 style={{ fontSize: 'clamp(2.25rem, 4vw, 3.75rem)' }}
               >
                 Match, Hatch, and Pop Through Colorful Worlds.
               </h1>
 
               <p className="mt-5 text-base sm:text-lg text-[#C8C0DC] leading-relaxed max-w-[60ch] tracking-[0.005em]">
-                Pop &amp; Hatch is a joyful Match-3 puzzle game crafted for children and families.
+                Royal Crush is a joyful Match-3 puzzle game crafted for children and families.
                 Match vibrant jelly candies next to speckled eggs to rescue little chicks, light up
                 rainbow lightning blasts, and clear waffle and ice boards—without ads, countdown
                 timers, or personal data tracking.
@@ -199,7 +212,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
               Gentle puzzles that reward curiosity
             </h2>
             <p className="mt-2 text-sm sm:text-base text-[#B8AFCE]">
-              Every mechanic in Pop &amp; Hatch is tuned to be joyful, readable, and stress-free for
+              Every mechanic in Royal Crush is tuned to be joyful, readable, and stress-free for
               young players.
             </p>
 
@@ -293,7 +306,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
               </h2>
               <p className="mt-3 text-base text-[#C8C0DC] leading-relaxed">
                 Children deserve a play space without hidden trackers, surprise purchases, or
-                intrusive ads. Pop &amp; Hatch follows strict Children’s Online Privacy Protection
+                intrusive ads. Royal Crush follows strict Children’s Online Privacy Protection
                 Act (COPPA) standards from the ground up.
               </p>
               <div className="mt-6">

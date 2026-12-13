@@ -19,16 +19,22 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
   return (
     <header className="sticky top-0 z-40 bg-[#110E1A]/95 backdrop-blur-md border-b border-[#2E2744]">
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-8">
-        {/* Zone 1: Single text element wordmark */}
+        {/* Zone 1: Brand icon + single-line wordmark */}
         <a
           href="#/"
           onClick={(e) => {
             e.preventDefault();
             handleNav('home');
           }}
-          className="font-display text-xl font-extrabold tracking-tight text-[#F5F3FA] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FF5278] rounded"
+          className="inline-flex items-center gap-2.5 font-display text-xl font-extrabold tracking-tight text-[#F5F3FA] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FF5278] rounded"
         >
-          Pop &amp; Hatch
+          <img
+            src="./assets/aistudio/IMG_5302_859f20c1.jpeg"
+            alt="Royal Crush game logo"
+            referrerPolicy="no-referrer"
+            className="w-8 h-8 rounded-lg object-cover border border-[#3B3257] shrink-0"
+          />
+          <span>Royal Crush</span>
         </a>
 
         {/* Zone 2: 4 concise single-line nav links */}

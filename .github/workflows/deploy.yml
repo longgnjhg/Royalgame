@@ -1,4 +1,4 @@
-name: Deploy Pop & Hatch to GitHub Pages
+name: Deploy Royal Crush to GitHub Pages
 
 on:
   push:

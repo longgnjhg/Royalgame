@@ -70,7 +70,7 @@ export const PrivacyPolicyPage: React.FC<PrivacyPolicyPageProps> = ({ onNavigate
             className="inline-flex items-center gap-2 text-sm font-semibold text-[#B8AFCE] hover:text-[#F5F3FA] transition-colors cursor-pointer"
           >
             <ArrowLeft className="w-4 h-4" aria-hidden="true" />
-            Back to Pop &amp; Hatch Home
+            Back to Royal Crush Home
           </button>
 
           <p className="mt-6 text-sm font-medium text-[#A89EC2] tracking-[0.01em]">
@@ -85,7 +85,7 @@ export const PrivacyPolicyPage: React.FC<PrivacyPolicyPageProps> = ({ onNavigate
           </h1>
 
           <p className="mt-4 text-base sm:text-lg text-[#C8C0DC] leading-relaxed max-w-[68ch] tracking-[0.005em]">
-            Written in plain, transparent language for parents and legal guardians. Pop &amp; Hatch
+            Written in plain, transparent language for parents and legal guardians. Royal Crush
             is designed so kids can play safely with zero personal data collection, zero third-party
             ads, and strict local-only progress storage.
           </p>
@@ -156,7 +156,7 @@ export const PrivacyPolicyPage: React.FC<PrivacyPolicyPageProps> = ({ onNavigate
               At-a-Glance Data Practices
             </h2>
             <p className="mt-2 text-sm sm:text-base text-[#B8AFCE]">
-              A direct summary of how every category of data is handled inside Pop &amp; Hatch.
+              A direct summary of how every category of data is handled inside Royal Crush.
             </p>
 
             <div className="mt-5 overflow-x-auto rounded-2xl border border-[#2E2744] bg-[#1B1628]">

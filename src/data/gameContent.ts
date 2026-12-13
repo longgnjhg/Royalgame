@@ -156,8 +156,8 @@ export const PRIVACY_SECTIONS: PolicySection[] = [
     number: '01.',
     title: 'Overview & COPPA Commitment',
     paragraphs: [
-      'SunnySprout Games ("we," "our," or "us") builds Pop & Hatch specifically for children and families. Protecting children’s privacy online is foundational to how we design every screen, puzzle, and support channel.',
-      'This Privacy Policy complies with the United States Children’s Online Privacy Protection Act (COPPA, 16 C.F.R. Part 312), as well as applicable family privacy standards including GDPR-K and the Apple Kids Category & Google Play Families guidelines. Pop & Hatch is designed so children can play freely without creating an account, sharing personal details, or viewing third-party advertisements.',
+      'SunnySprout Games ("we," "our," or "us") builds Royal Crush specifically for children and families. Protecting children’s privacy online is foundational to how we design every screen, puzzle, and support channel.',
+      'This Privacy Policy complies with the United States Children’s Online Privacy Protection Act (COPPA, 16 C.F.R. Part 312), as well as applicable family privacy standards including GDPR-K and the Apple Kids Category & Google Play Families guidelines. Royal Crush is designed so children can play freely without creating an account, sharing personal details, or viewing third-party advertisements.',
     ],
   },
   {
@@ -165,7 +165,7 @@ export const PRIVACY_SECTIONS: PolicySection[] = [
     number: '02.',
     title: 'Information We Do Not Collect from Children',
     paragraphs: [
-      'We do not knowingly collect, solicit, store, or share personal information from children under 13 years of age (or the applicable age of digital consent in your jurisdiction). Specifically, Pop & Hatch never collects:',
+      'We do not knowingly collect, solicit, store, or share personal information from children under 13 years of age (or the applicable age of digital consent in your jurisdiction). Specifically, Royal Crush never collects:',
     ],
     bullets: [
       'First or last names, home addresses, usernames, or child email addresses',
@@ -180,7 +180,7 @@ export const PRIVACY_SECTIONS: PolicySection[] = [
     number: '03.',
     title: 'Local On-Device Gameplay Storage',
     paragraphs: [
-      'To make Pop & Hatch enjoyable across play sessions, basic gameplay state—such as completed levels, high scores, rescued chick totals, and sound or hint preferences—is saved strictly locally on your device using standard local storage.',
+      'To make Royal Crush enjoyable across play sessions, basic gameplay state—such as completed levels, high scores, rescued chick totals, and sound or hint preferences—is saved strictly locally on your device using standard local storage.',
       'This local save data never leaves your phone, tablet, or browser, is not linked to any personal identity, and is never transmitted to analytics brokers or remote profiling servers. Parents or children can reset or clear local progress at any time through device settings or by clearing site/app data.',
     ],
   },
@@ -189,7 +189,7 @@ export const PRIVACY_SECTIONS: PolicySection[] = [
     number: '04.',
     title: 'Parent Gate & Parent-Initiated Inquiries',
     paragraphs: [
-      'Any external link, support form, or privacy inquiry inside Pop & Hatch is placed behind an adult Parent Gate (such as a two-step multiplication or addition verification check) designed to prevent children from submitting information without a parent or legal guardian present.',
+      'Any external link, support form, or privacy inquiry inside Royal Crush is placed behind an adult Parent Gate (such as a two-step multiplication or addition verification check) designed to prevent children from submitting information without a parent or legal guardian present.',
       'When a parent or guardian passes the Parent Gate and voluntarily sends us a question at privacy@sunnysproutgames.com or through our Parent Inquiry Form, we collect only the parent’s email address and message for the sole purpose of answering that specific request (in accordance with COPPA’s one-time response exception, 16 C.F.R. § 312.5(c)(3)). We do not add parent emails to marketing lists, and we delete support correspondence once the inquiry is resolved.',
     ],
   },
@@ -198,7 +198,7 @@ export const PRIVACY_SECTIONS: PolicySection[] = [
     number: '05.',
     title: 'Zero Advertising, Analytics SDKs, or Social Plugins',
     paragraphs: [
-      'Pop & Hatch contains zero third-party advertising networks, zero programmatic ad banners, zero rewarded-video ad trackers, and zero social media sharing buttons.',
+      'Royal Crush contains zero third-party advertising networks, zero programmatic ad banners, zero rewarded-video ad trackers, and zero social media sharing buttons.',
       'Because we do not integrate behavioral analytics or ad-tech SDKs, no third party collects device fingerprints, IP-based profiles, or usage telemetry from children playing the game.',
     ],
   },

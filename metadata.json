@@ -1,0 +1,6 @@
+{
+  "name": "Pop & Hatch",
+  "description": "Colorful, kid-friendly Match-3 puzzle game showcase with playable mini-board and COPPA-compliant privacy policy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
